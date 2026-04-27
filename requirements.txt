@@ -1,0 +1,4 @@
+# Dépendance principale pour la transcription
+openai-whisper
+
+# Note : FFmpeg doit être installé sur le système (non géré par pip/uv)
